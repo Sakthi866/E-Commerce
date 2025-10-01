@@ -1,0 +1,48 @@
+
+
+
+
+
+/* ✅ Bottom category scroll fix */
+#category-menu {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  position: relative;
+  left: 450px;
+  padding: 10px;
+  white-space: nowrap;
+  list-style: none; /* remove dots */
+  -webkit-overflow-scrolling: touch; /* smooth scroll on mobile */
+  padding-left: 0;
+  margin: 0;
+}
+
+#category-menu::-webkit-scrollbar {
+  display: none; /* hide scrollbar on mobile */
+}
+
+/* ✅ Each nav item spacing */
+#category-menu .nav-item {
+  flex: 0 0 auto; /* don’t shrink */
+  margin-right: 12px;
+}
+
+/* ✅ On small screens, top nav buttons shrink nicely */
+@media (max-width: 768px) {
+  #right-menu .btn {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+  #brand-logo {
+    font-size: 18px;
+    padding: 5px 10px;
+  }
+  #search-form {
+    max-width: 100% !important;
+  }
+  #category-menu{
+    position: relative;
+  left: 10px;
+  }
+}
